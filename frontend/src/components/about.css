@@ -1,0 +1,39 @@
+.about-container {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-start;
+    padding: 3rem 1rem;
+    font-family: "Poppins", sans-serif;
+  }
+.toggle-btn {
+    margin-top: 1.5rem;
+    padding: 0.8rem 2rem;
+    background: linear-gradient(135deg, #007bff, #6610f2);
+    color: white;
+    font-weight: 600;
+    border: none;
+    border-radius: 30px;
+    cursor: pointer;
+    font-size: 1rem;
+    transition: all 0.3s ease;
+  }
+  
+  .toggle-btn:hover {
+    transform: scale(1.05);
+    opacity: 0.9;
+  }
+  
+  .stopwatch-section {
+    margin-top: 2rem;
+    background: #fff;
+    border-radius: 16px;
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.15);
+    padding: 2rem;
+    width: 320px;
+    text-align: center;
+    animation: fadeIn 0.5s ease-in-out;
+  }
+  
+  

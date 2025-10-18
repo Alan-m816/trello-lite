@@ -1,0 +1,109 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+  }
+  
+  body {
+    background: linear-gradient(135deg, #1a1a2e, #16213e, #0f3460);
+    color: #fff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+  }
+  
+  .calendar-container {
+    background: rgba(255, 255, 255, 0.07);
+    backdrop-filter: blur(15px);
+    border-radius: 25px;
+    padding: 40px 50px;
+    width: 400px;
+    text-align: center;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.4);
+    transition: all 0.3s ease;
+  }
+  
+  .calendar-container:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.5);
+  }
+  
+  .title {
+    font-size: 1.8rem;
+    font-weight: 600;
+    background: linear-gradient(90deg, #00d4ff, #007bff);
+    
+    -webkit-text-fill-color: transparent;
+    margin-bottom: 25px;
+  }
+  
+  .clock-section {
+    margin-bottom: 25px;
+  }
+  
+  .time-text {
+    font-size: 2.8rem;
+    color: #00e0ff;
+    text-shadow: 0 0 12px rgba(0, 224, 255, 0.7);
+    margin-bottom: 5px;
+  }
+  
+  .date-text {
+    font-size: 1rem;
+    color: #cfd9e6;
+    letter-spacing: 0.5px;
+  }
+  
+  .calendar {
+    margin-top: 20px;
+  }
+  
+  .calendar-header {
+    font-size: 1.2rem;
+    font-weight: 500;
+    margin-bottom: 10px;
+    color: #00c6ff;
+  }
+  
+  .calendar-grid {
+    display: grid;
+    grid-template-columns: repeat(7, 1fr);
+    gap: 8px;
+  }
+  
+  .day-header {
+    font-size: 0.9rem;
+    font-weight: 600;
+    color: #9fd3ff;
+  }
+  
+  .day-cell {
+    height: 45px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 10px;
+    font-size: 1rem;
+    transition: all 0.2s ease;
+    color: #fff;
+  }
+  
+  .day-cell:not(.empty):hover {
+    background: rgba(0, 224, 255, 0.15);
+    transform: scale(1.05);
+  }
+  
+  .today {
+    background: linear-gradient(45deg, #00e0ff, #00bfff);
+    color: #000;
+    font-weight: bold;
+    box-shadow: 0 0 10px rgba(0, 224, 255, 0.8);
+  }
+  
+  .empty {
+    visibility: hidden;
+  }
+  

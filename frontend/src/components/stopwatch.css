@@ -1,0 +1,54 @@
+Scoped only to Stopwatch
+.stopwatch-bg {
+    background: linear-gradient(135deg, #1e1e2f, #252540, #171727);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 40px;
+    border-radius: 20px;
+  }
+  
+  .stopwatch-container {
+    background: rgba(255, 255, 255, 0.05);
+    backdrop-filter: blur(12px);
+    border-radius: 20px;
+    padding: 30px 50px;
+    text-align: center;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.3);
+  }
+  
+  .stopwatch-title {
+    font-size: 2rem;
+    margin-bottom: 20px;
+    background: linear-gradient(45deg, #00c6ff, #0072ff);
+   
+    -webkit-text-fill-color: transparent;
+  }
+  
+  .stopwatch-time {
+    font-size: 3rem;
+    color: #00e0ff;
+    text-shadow: 0 0 10px rgba(0, 224, 255, 0.7);
+    margin-bottom: 20px;
+  }
+  
+  .timer-buttons {
+    display: flex;
+    gap: 12px;
+  }
+  
+  .start {
+    background: linear-gradient(45deg, #00ff8f, #00c86f);
+    color: #000;
+  }
+  
+  .stop {
+    background: linear-gradient(45deg, #ff4646, #ff2a2a);
+    color: #fff;
+  }
+  
+  .reset {
+    background: linear-gradient(45deg, #f5b921, #ff9900);
+    color: #000;
+  }
+  
